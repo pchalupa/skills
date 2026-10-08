@@ -85,7 +85,7 @@ The document earns nothing if the next agent never opens it, so make the repo's 
   - **Keep the table above accurate.** A new document gets a row, a deleted one loses its row, and a row whose file has moved gets the new path.
   ```
 
-- `AGENTS.md` is tables and bullets, not prose. Keep the whole file under 100 lines.
+- Keep the `## Documentation` section concise, using tables and bullets. Preserve unrelated instructions even if the file already exceeds 100 lines.
 
 ## Voice
 
