@@ -11,12 +11,13 @@
       "name": "Documentation",
       "description": "Documenting a software project: ADRs for settled decisions, RFCs for open ones, RAID logs for delivery risk, C4 diagrams for architecture.",
       "category": "documentation",
-      "tags": ["adr", "rfc", "raid", "c4", "architecture"],
+      "tags": ["adr", "rfc", "raid", "c4", "architecture", "readme"],
       "source": "./skills/docs",
       "skills": [
         "./adr-authoring",
         "./rfc-authoring",
         "./raid-logging",
+        "./readme-authoring",
         "./architecture-diagramming"
       ]
     }

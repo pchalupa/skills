@@ -11,7 +11,12 @@ My personal [agent skills](https://code.claude.com/docs/en/skills). Each skill i
 | `rfc-authoring`              | Propose an open technical decision for async review.           |
 | `raid-logging`               | Track project risks, assumptions, issues, and dependencies.    |
 | `architecture-diagramming`   | Draw C4 architecture diagrams in Mermaid.                      |
+| `readme-authoring`           | Write the repository README a new contributor starts from.     |
 | `acli-cli`                   | Drive Jira and Confluence from the Atlassian CLI.              |
+| `changeset-authoring`        | Write package release entries for Changesets.                  |
+| `ticket-authoring`           | Write a bug report or task a stranger can pick up.             |
+| `pull-request-authoring`     | Write a pull request description a reviewer reads in a minute. |
+| `gh-issue-authoring`         | Interview, then file a short GitHub bug, feature, or task.     |
 | `react-native-accessibility` | Write accessible React Native UI and tests that query by role. |
 | `voice-profile`              | Write text in my voice.                                        |
 
