@@ -16,6 +16,7 @@ My personal [agent skills](https://code.claude.com/docs/en/skills). Each skill i
 | `changeset-authoring`        | Write package release entries for Changesets.                  |
 | `ticket-authoring`           | Write a bug report or task a stranger can pick up.             |
 | `pull-request-authoring`     | Write a pull request description a reviewer reads in a minute. |
+| `commit-message-authoring`   | Write a one-line commit message in the repository's style.     |
 | `gh-issue-authoring`         | Interview, then file a short GitHub bug, feature, or task.     |
 | `react-native-accessibility` | Write accessible React Native UI and tests that query by role. |
 | `voice-profile`              | Write text in my voice.                                        |

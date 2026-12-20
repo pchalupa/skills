@@ -30,7 +30,7 @@ _Done when you hold the template that applies, every link the description will c
 _Done when every template section is filled or left with its own comment, and no scaffolding of yours survives._
 
 - **One sentence: what this does and why**, in third person — "Fixes the routine audio cutting out when the app returns to the foreground", "Adds a Rive animation rendered behind every screen". Name the user-visible symptom and the condition that triggers it, not the file you touched. For most PRs this sentence and the links are the whole description.
-- **Add a short bullet only for what would surprise the reviewer or block their checkout**, at most three:
+- **Add a short bullet only for what would surprise the reviewer or block their checkout**, at most two:
   - What the reviewer's checkout needs: a native rebuild, a migration, a new env var.
   - A deliberate non-change a reviewer would otherwise flag, with its reason in one clause.
   - A partial fix: what stays open and where it is tracked.
@@ -46,7 +46,7 @@ _Done when every template section is filled or left with its own comment, and no
 _Done when every check passes._
 
 - **The first sentence stands alone.** A reviewer who reads nothing else knows what they are looking at.
-- **Body under 60 words**, excluding links, checkboxes, and attachments. Over that, cut back to the first sentence and re-add only what passes step 2's bullet test.
+- **Body under 40 words**, excluding links, checkboxes, and attachments. Over that, cut back to the first sentence and re-add only what passes step 2's bullet test.
 - **Every section of the template is present**, in its order, either filled or holding its original comment.
 - **Every link resolves** and is labelled with what it shows.
 - **Screenshots or recordings are attached** for a visible change, or the user knows they still owe them.
