@@ -20,6 +20,19 @@
         "./readme-authoring",
         "./architecture-diagramming"
       ]
+    },
+    {
+      "name": "Development",
+      "description": "Writing that travels with a code change: commit messages, pull request descriptions, changesets, and JSDoc.",
+      "category": "development",
+      "tags": ["commit", "pull-request", "changeset", "jsdoc", "git"],
+      "source": "./skills/development",
+      "skills": [
+        "./commit-message-authoring",
+        "./pull-request-authoring",
+        "./changeset-authoring",
+        "./jsdoc-authoring"
+      ]
     }
   ]
 }

@@ -12,12 +12,12 @@ My personal [agent skills](https://code.claude.com/docs/en/skills). Each skill i
 | `raid-logging`               | Track project risks, assumptions, issues, and dependencies.    |
 | `architecture-diagramming`   | Draw C4 architecture diagrams in Mermaid.                      |
 | `readme-authoring`           | Write the repository README a new contributor starts from.     |
-| `acli-cli`                   | Drive Jira and Confluence from the Atlassian CLI.              |
-| `changeset-authoring`        | Write package release entries for Changesets.                  |
-| `ticket-authoring`           | Write a bug report or task a stranger can pick up.             |
-| `pull-request-authoring`     | Write a pull request description a reviewer reads in a minute. |
 | `commit-message-authoring`   | Write a one-line commit message in the repository's style.     |
+| `pull-request-authoring`     | Write a pull request description a reviewer reads in a minute. |
+| `changeset-authoring`        | Write package release entries for Changesets.                  |
 | `jsdoc-authoring`            | Write lean JSDoc comments, with examples for public API.       |
+| `acli-cli`                   | Drive Jira and Confluence from the Atlassian CLI.              |
+| `ticket-authoring`           | Write a bug report or task a stranger can pick up.             |
 | `gh-issue-authoring`         | Interview, then file a short GitHub bug, feature, or task.     |
 | `react-native-accessibility` | Write accessible React Native UI and tests that query by role. |
 | `voice-profile`              | Write text in my voice.                                        |
@@ -40,11 +40,12 @@ Add `--global` to install for every project instead of the current one.
 
 ### Claude Code plugin
 
-The documentation skills also ship as a Claude Code plugin.
+The documentation and development skills also ship as Claude Code plugins.
 
 ```sh
 /plugin marketplace add pchalupa/skills
 /plugin install Documentation@pchalupa-skills
+/plugin install Development@pchalupa-skills
 ```
 
 ## License
