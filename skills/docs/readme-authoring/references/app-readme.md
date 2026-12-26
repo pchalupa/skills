@@ -10,7 +10,7 @@
 
 > A tool or credential the install command does not cover goes in a callout above the command it gates. Drop when there are none.
 
-> Before running `<install command>`, install [<tool>](<link>).
+> Before running `<install command>`, install [<tool>](link).
 
 Start the development server:
 

@@ -34,8 +34,8 @@
 
 > What it does, in a sentence.
 
-| Option | Type | Default | Description |
-| --- | --- | --- | --- |
+| Option   | Type     | Default     | Description        |
+| -------- | -------- | ----------- | ------------------ |
 | `<name>` | `<type>` | `<default>` | <what it controls> |
 
 ## Publishing
