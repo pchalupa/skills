@@ -1,9 +1,9 @@
 ---
-name: gh-issue-authoring
+name: issue-authoring
 description: >-
   Interview the user, then write and file a short GitHub issue — a bug report,
   a feature request, or a task. Use when the user wants a GitHub issue opened,
-  drafted, or cleaned up, or invokes `/gh-issue`.
+  drafted, or cleaned up, or invokes `/issue`.
 ---
 
 # GitHub Issue Authoring
